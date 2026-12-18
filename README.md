@@ -1,6 +1,6 @@
 # Ex.No.  - SIMULATION OF POST PROCESSING IN ADDITIVE MANUFACTURING
 
-### DATE: 
+### DATE: 18-12-2026
 
 ## AIM: 
 ### To simulate the post processing of 3d printed parts via support Removal, UV Curing & Heat Treatment.
@@ -33,6 +33,7 @@
 
 ## OUTPUT :
 
+
 ## Support Removal Process
 ![1234_1](https://github.com/Sellakumar1987/Ex.No.9---SIMULATION-OF-POST--PROCESSING-IN-ADDITIVE-MANUFACTURING/assets/113594316/772fb2a3-62b2-4654-8777-d06c89da300e)
 ![1234_2](https://github.com/Sellakumar1987/Ex.No.9---SIMULATION-OF-POST--PROCESSING-IN-ADDITIVE-MANUFACTURING/assets/113594316/54ddd8f1-cf4e-4812-9573-129f16839b59)
@@ -46,9 +47,12 @@
 ![123_2](https://github.com/Sellakumar1987/Ex.No.9---SIMULATION-OF-POST--PROCESSING-IN-ADDITIVE-MANUFACTURING/assets/113594316/2801d001-e6cd-4b6c-9d5f-712067d3bc3c)
 
 ## Output:
+<img width="1077" height="806" alt="WhatsApp Image 2026-12-18 at 8 57 56 PM" src="https://github.com/user-attachments/assets/b2ea37f6-eb14-475d-a231-0a670a5b9cf5" />
+<img width="1092" height="788" alt="WhatsApp Image 2026-12-18 at 8 58 06 PM" src="https://github.com/user-attachments/assets/e9dbe864-9b88-44f6-8ddd-3fd1a79fd2ed" />
+<img width="1056" height="782" alt="WhatsApp Image 2026-12-18 at 8 58 17 PM" src="https://github.com/user-attachments/assets/3d2e233c-8991-41b2-a8a5-71b7367e8022" />
 
-### Name:
-### Register Number:
+### Name:lokitha.k
+### Register Number:26008528
 
 ## Result: 
 ### Thus the simulation on the Postprocessing in additive manufacturing is completed.
